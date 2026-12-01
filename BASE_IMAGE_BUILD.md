@@ -35,6 +35,13 @@ II - Linux / macOS
 ```
 ### Step 3: Authenticate to Docker Hub (Enter your Docker Hub password or Personal Access Token when prompted).
 ```bash
+
+Verify Docker
+
+# docker --version
+# docker info | grep -i root
+# docker info | grep Username
+
 # docker login -u <YOUR_DOCKERHUB_USERNAME>
 ```
 
@@ -42,7 +49,7 @@ II - Linux / macOS
 ```bash
 # mkdir -p ~/base-image-factory/{base,python-runtime,java-runtime,orders-api,billing-api}
 # cd ~/base-image-factory
-# tree
+# tree ~/base-image-factory
 ```
 
 Create Base Dockerfile
@@ -50,6 +57,7 @@ Create Base Dockerfile
 # cd ~/base-image-factory/base
 # nano Dockerfile
 ```
+
 ```bash
 # -----------------------------------------------------------------------------
 # Enterprise Hardened Base Image
@@ -78,7 +86,7 @@ ENV DEBIAN_FRONTEND=noninteractive TZ=Asia/Kolkata LANG=C.UTF-8 APP_HOME=/opt/ap
 RUN apt-get update && apt-get upgrade -y && \
 	apt-get install -y --no-install-recommends ca-certificates tzdata curl wget && \
 	ln -snf /usr/share/zoneinfo/$TZ /etc/localtime && echo $TZ > /etc/timezone && \ 
-	apt-get purge -y --auto-remove && apt-get clean && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
+	apt-get clean && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
 
 # Fixed UID/GID so volume permissions are predictable across hosts
 RUN groupadd -g 10001 appgroup && useradd  -u 10001 -g appgroup -m -s /usr/sbin/nologin appuser && \
@@ -95,12 +103,20 @@ USER 10001
 # Default startup command
 CMD ["/bin/bash"]
 ```
-
+```bash
+# cat Dockerfile
+```
 ### Step 5: Build & Validate the Image
 
 Build
 ```bash
 # docker build --build-arg BUILD_DATE="$(date -u +%Y-%m-%dT%H:%M:%SZ)" --build-arg BASE_VERSION=1.0.0 -t enterprise-base:1.0.0-rc1 .
+OR
+# docker build \
+	--build-arg BUILD_DATE="$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+	--build-arg BASE_VERSION="1.0.0" \
+	-t enterprise-base:1.0.0-rc1 \
+	.
 # docker images enterprise-base
 ```
 
@@ -124,5 +140,11 @@ Test 5: Outbound HTTPS check
 Test 6: Inspect OCI labels and layer history
 # docker inspect enterprise-base:1.0.0-rc1 | jq '..Config | {User, WorkingDir, Env, Labels}'
 # docker history enterprise-base:1.0.0-rc1
+# docker inspect enterprise-base:1.0.0-rc1 \
+	--format '{{json .Config.Labels}}'
+
+Test 7: Verify Image Size - Verify image optimisation and cleanup.
+# docker images enterprise-base
+
 ```
 
