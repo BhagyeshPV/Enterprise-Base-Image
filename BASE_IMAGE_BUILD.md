@@ -98,7 +98,7 @@ WORKDIR /opt/app
 # Non-root execution
 
 
-USER 10001
+USER appuser
 
 # Default startup command
 CMD ["/bin/bash"]
