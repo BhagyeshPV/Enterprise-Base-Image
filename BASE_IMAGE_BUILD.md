@@ -88,8 +88,41 @@ RUN groupadd -g 10001 appgroup && useradd  -u 10001 -g appgroup -m -s /usr/sbin/
 WORKDIR /opt/app
 
 # Non-root execution
+
+
 USER 10001
 
 # Default startup command
 CMD ["/bin/bash"]
 ```
+
+### Step 5: Build & Validate the Image
+
+Build
+```bash
+# docker build --build-arg BUILD_DATE="$(date -u +%Y-%m-%dT%H:%M:%SZ)" --build-arg BASE_VERSION=1.0.0 -t enterprise-base:1.0.0-rc1 .
+# docker images enterprise-base
+```
+
+Security & Compliance Verification Suite
+```bash
+Test 1: Non-root UID check (Expected: uid=10001(appuser))
+# docker run --rm enterprise-base:1.0.0-rc1 id
+
+Test 2: Verify /etc immutability for non-root
+# docker run --rm enterprise-base:1.0.0-rc1 sh -c 'touch /etc/test 2>&1 || echo "PASS: Write to /etc denied"'
+
+Test 3: Verify /opt/app writability
+# docker run --rm enterprise-base:1.0.0-rc1 sh -c 'touch /opt/app/health.tmp && rm /opt/app/health.tmp && echo "PASS: /opt/app writable"'
+
+Test 4: Timezone check
+# docker run --rm enterprise-base:1.0.0-rc1 date
+
+Test 5: Outbound HTTPS check
+# docker run --rm enterprise-base:1.0.0-rc1 sh -c 'curl -sI https://google.com | head -1'
+
+Test 6: Inspect OCI labels and layer history
+# docker inspect enterprise-base:1.0.0-rc1 | jq '..Config | {User, WorkingDir, Env, Labels}'
+# docker history enterprise-base:1.0.0-rc1
+```
+
