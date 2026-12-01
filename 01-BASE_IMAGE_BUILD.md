@@ -149,6 +149,6 @@ Test 7: Verify Image Size - Verify image optimisation and cleanup.
 
 | | |
 |---|---|
-| **Next Refer**| [PYTHON RUNTIME BUILD](https://github.com/BhagyeshPV/Enterprise-Base-Image/blob/main/PYTHON-RUNTIME.md) OR [JAVA RUNTIME BUILD](https://github.com/BhagyeshPV/Enterprise-Base-Image/blob/main/JAVA-RUNTIME.md) |
+| **Next Refer**| [PYTHON RUNTIME BUILD](https://github.com/BhagyeshPV/Enterprise-Base-Image/blob/main/02-PYTHON-RUNTIME.md) |
 | **Previous Refer**| [README](https://github.com/BhagyeshPV/Enterprise-Base-Image/blob/main/README.md) |
 ---
