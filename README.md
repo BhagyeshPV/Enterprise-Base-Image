@@ -10,7 +10,7 @@
 | **Level** | L2/L3 — Engineer |
 | **Role you play** | Platform/Infrastructure Engineer owning the organisation's container base images |
 | **Scope** | `Dockerfile.md`, `Docker-commands.md`, `Docker-push.md`, `Docker-commit.md`, `Cloud-AWS`|
-| **Reference**| [MIGRATION.md](https://github.com/BhagyeshPV/SUMA-4-to-SUMA-5-Migration/blob/main/MIGRATION.md) |
+| **Reference**| [BASE IMAGE BUILD.md](https://github.com/BhagyeshPV/Enterprise-Base-Image/blob/main/BASE_IMAGE_BUILD.md) |
 ---
 
 
