@@ -33,15 +33,7 @@ Solution: Build an Internal Base-Image Factory with a strict 3-tier inheritance 
 
 The runtime and application images inherit from this base image.
 
-## 3. Environment Used
-| | |
-|---|---|
-| **OS** | Ubuntu |
-| **Docker** | Installed |
-| **User** | ubuntu |
-| **Working Dir** | `/home/ubuntu`|
-
-## 4. Image hierarchy
+## 3. Image hierarchy
 
 ```mermaid
 flowchart TD
@@ -59,6 +51,13 @@ flowchart TD
     P --> O
     J --> BI
 ```
+## 4. Environment Used
+| | |
+|---|---|
+| **OS** | Ubuntu |
+| **Docker** | Installed |
+| **User** | ubuntu |
+| **Working Dir** | `/home/ubuntu`|
 
 ## 5. 🛠️ Supported Distributions (In this Project)
 
