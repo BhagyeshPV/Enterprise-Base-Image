@@ -68,6 +68,22 @@ flowchart TD
 * **SSH Connection**
 * **Inbound Security Group Rules: Allow SSH (Port 22) and Custom TCP (Port 8080)**
 
+## 5. 📂 Repository Structure
+Repository Structure
+
+Enterprise-Base-Image/
+	│
+	├── README.md
+	├── STEP-01-BASE-IMAGE.md
+	├── STEP-02-PYTHON-RUNTIME.md
+	├── STEP-03-JAVA-RUNTIME.md
+	├── STEP-04-APPLICATION-IMAGES.md
+	├── STEP-05-VALIDATION-AND-TROUBLESHOOTING.md
+	└── STEP-06-IMAGE-LIFECYCLE-OPERATIONS.md
+	├── LICENSE
+	│
+	├── .gitignore
+
 ## ⚠️ <sub>Professional Disclaimer</sub>
 <sub><i>This repository is an independently developed portfolio to demonstrate Docker, DevOps, and Platform Engineering concepts.</i></sub>
 <sub><i>No proprietary code, confidential information, customer data, or internal documentation from any current or former employer has been used. All examples, configurations, and documentation are generic, tested and validated in nature, and should be reviewed and adapted before use in production environments.</i></sub>
