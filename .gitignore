@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Java
+*.class
+*.jar
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp Files
+*.tmp
+*.swp
+
+# Docker Archives
+*.tar
