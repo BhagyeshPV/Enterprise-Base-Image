@@ -95,6 +95,6 @@ Layer Inheritance (History) Validation:
 
 | | |
 |---|---|
-| **Next Refer**| [JAVA RUNTIME BUILD](https://github.com/BhagyeshPV/Enterprise-Base-Image/blob/main/JAVA-RUNTIME.md) |
-| **Previous Refer**| [BASE IMAGE BUILD](https://github.com/BhagyeshPV/Enterprise-Base-Image/blob/main/BASE_IMAGE_BUILD.md) |
+| **Next Refer**| [JAVA RUNTIME BUILD](https://github.com/BhagyeshPV/Enterprise-Base-Image/blob/main/03-JAVA-RUNTIME.md) |
+| **Previous Refer**| [BASE IMAGE BUILD](https://github.com/BhagyeshPV/Enterprise-Base-Image/blob/main/01-BASE_IMAGE_BUILD.md) |
 ---
