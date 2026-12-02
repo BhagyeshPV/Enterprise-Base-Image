@@ -144,18 +144,23 @@ Test 5: Outbound HTTPS check
 # docker run --rm enterprise-base:1.0.0-rc1 sh -c 'curl -sI https://google.com | head -1'
 
 Test 6: Inspect OCI labels and layer history
-# docker inspect enterprise-base:1.0.0-rc1 | jq '..Config | {User, WorkingDir, Env, Labels}'
+# docker inspect enterprise-base:1.0.0-rc1 | jq '.[0].Config | {User, WorkingDir, Env, Labels}'
 # docker history enterprise-base:1.0.0-rc1
-# docker inspect enterprise-base:1.0.0-rc1 \
-	--format '{{json .Config.Labels}}'
+# docker inspect enterprise-base:1.0.0-rc1 --format '{{json .Config.Labels}}'
 
 Test 7: Verify Image Size - Verify image optimisation and cleanup.
 # docker images enterprise-base
+
+Test 8: 
+# docker image ls
+# docker history <image name>
 
 ```
 <img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/4bcc8e91-46c4-4770-bf63-6a7099fe6e9b" />
 
 <img width="750" height="100" alt="image" src="https://github.com/user-attachments/assets/0ec2d058-77d8-4edd-ba90-c7361b578f74" />
+
+<img width="1161" height="415" alt="image" src="https://github.com/user-attachments/assets/3b67fc28-60b4-4f70-8c68-90d8249b6eff" />
 
 | | |
 |---|---|
