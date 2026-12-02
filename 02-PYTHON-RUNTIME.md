@@ -62,6 +62,7 @@ Build
 # cd ~/base-image-factory/python-runtime
 # docker build --build-arg RUNTIME_VERSION=1.0.0 -t enterprise-python-runtime:1.0.0-rc1 .
 ```
+<img width="750" height="300" alt="image" src="https://github.com/user-attachments/assets/36f7b018-b75c-4296-b697-aeb5ac4bb534" />
 
 Verify / Validate 
 ```bash
@@ -92,6 +93,8 @@ OR
 Layer Inheritance (History) Validation:
 # docker history enterprise-python-runtime:1.0.0-rc1
 ```
+<img width="979" height="194" alt="image" src="https://github.com/user-attachments/assets/59fc149b-629e-4a20-84a9-357e149a4dad" />
+
 
 | | |
 |---|---|
