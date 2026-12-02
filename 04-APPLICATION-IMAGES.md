@@ -82,6 +82,9 @@ Build
 # cd ~/base-image-factory/orders-api
 # docker build -t orders-api:1.0.0 .
 ```
+<img width="965" height="506" alt="image" src="https://github.com/user-attachments/assets/8b950bde-8da2-408f-866c-28e2661fd3fb" />
+
+
 Verify / Validate 
 ```bash
 
