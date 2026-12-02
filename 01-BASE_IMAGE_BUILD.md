@@ -42,7 +42,9 @@ Verify Docker
 # docker info | grep Username
 
 # docker login -u <YOUR_DOCKERHUB_USERNAME>
+
 ```
+<img width="800" height="200" alt="image" src="https://github.com/user-attachments/assets/b5215bd2-f761-46eb-8476-bb7f0df5197f" />
 
 ### Step 4: Create Project Directory & Hardened Dockerfile
 ```bash
