@@ -122,6 +122,9 @@ OR
 	.
 # docker images enterprise-base
 ```
+<img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/e6480286-87ab-4b5a-bdf7-32dbae9f6c71" />
+
+
 
 Security & Compliance Verification Suite
 ```bash
@@ -150,6 +153,9 @@ Test 7: Verify Image Size - Verify image optimisation and cleanup.
 # docker images enterprise-base
 
 ```
+<img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/4bcc8e91-46c4-4770-bf63-6a7099fe6e9b" />
+
+<img width="750" height="100" alt="image" src="https://github.com/user-attachments/assets/0ec2d058-77d8-4edd-ba90-c7361b578f74" />
 
 | | |
 |---|---|
