@@ -21,6 +21,8 @@ I - Windows PowerShell (.pem permission fix) - [ This is Optional ]
 # icacls "C:\path\to\key.pem" /grant:r "$($env:USERNAME):(R)"
 # ssh -i "C:\path\to\key.pem" ubuntu@<EC2-PUBLIC-IP>
 ```
+<img width="800" height="175" alt="image" src="https://github.com/user-attachments/assets/bc52a959-760d-4560-b018-9601bfacd655" />
+
 II - Linux / macOS
 ```bash
 # chmod 400 /path/to/key.pem
