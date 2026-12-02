@@ -11,6 +11,7 @@
 ```bash
 # docker ps
 ```
+<img width="1500" height="100" alt="image" src="https://github.com/user-attachments/assets/0442916f-9f45-4ee3-bc06-c842c9487d97" />
 
 ### Application Validation
 1. Health Endpoint
@@ -21,6 +22,7 @@
 ```bash
 # curl http://localhost:8080/
 ```
+<img width="925" height="85" alt="image" src="https://github.com/user-attachments/assets/e012b73f-a937-49eb-9966-f384c144250b" />
 
 ### Security Validation
 1. User Detail Validation
@@ -37,6 +39,12 @@
 ```bash
 # docker exec orders-api sh -c 'touch /opt/app/testfile'
 ```
+Browser base validation
+
+<img width="550" height="175" alt="image" src="https://github.com/user-attachments/assets/2bb99303-db85-467e-abac-cdb9bdb24749" />
+
+<img width="550" height="175" alt="image" src="https://github.com/user-attachments/assets/f3a44b26-2977-47c3-b3d6-9585c342c5a7" />
+
 
 ### OCI Metadata Validation
 ```bash
