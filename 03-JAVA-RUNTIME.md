@@ -53,6 +53,8 @@ Build
 # docker build --build-arg RUNTIME_VERSION=1.0.0 -t enterprise-java-runtime:1.0.0-rc1 .
 ```
 
+<img width="725" height="350" alt="image" src="https://github.com/user-attachments/assets/12a31391-5ca1-42ba-9375-7b03d5866611" />
+
 Verify / Validate 
 ```bash
 
@@ -77,6 +79,10 @@ OR
 Layer Inheritance (History) Validation:
 # docker history enterprise-java-runtime:1.0.0-rc1
 ```
+<img width="1110" height="237" alt="image" src="https://github.com/user-attachments/assets/3c1606af-4bd7-4afe-b833-b7794e22f869" />
+<img width="1200" height="100" alt="image" src="https://github.com/user-attachments/assets/394d4bef-335f-4e10-9845-4631cf481f62" />
+
+
 
 | | |
 |---|---|
